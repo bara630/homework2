@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transparent Dropdown Menu</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center center/cover;
+        height: 100vh;
+    }
+
+    /* Transparent Navbar */
+    nav {
+        width: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(8px);
+        padding: 15px 0;
+        position: fixed;
+        top: 0;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li {
+        position: relative;
+        margin: 0 20px;
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 18px;
+        padding: 10px;
+        transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: #00f2ff;
+    }
+
+    /* Dropdown */
+    nav ul li ul {
+        position: absolute;
+        top: 40px;
+        left: 0;
+        background: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(6px);
+        list-style: none;
+        width: 150px;
+        display: none;
+        border-radius: 5px;
+    }
+
+    nav ul li ul li {
+        margin: 0;
+    }
+
+    nav ul li ul li a {
+        display: block;
+        padding: 10px;
+    }
+
+    nav ul li:hover ul {
+        display: block;
+    }
+
+    /* Page Content */
+    .content {
+        color: white;
+        text-align: center;
+        padding-top: 200px;
+        font-size: 40px;
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+
+        <li>
+            <a href="#">Services</a>
+            <ul>
+                <li><a href="#">Web Design</a></li>
+                <li><a href="#">Development</a></li>
+                <li><a href="#">SEO</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Projects</a>
+            <ul>
+                <li><a href="#">HTML Project</a></li>
+                <li><a href="#">CSS Project</a></li>
+                <li><a href="#">JavaScript Project</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="content">
+    Transparent Dropdown Navigation Menu
+</div>
+
+</body>
+</html>
